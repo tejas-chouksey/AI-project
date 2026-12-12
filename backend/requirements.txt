@@ -1,0 +1,16 @@
+# ==============================================================================
+# Indian Union Budget 2026-27 RAG System - Backend Dependencies
+# Verified on Python 3.12.10
+# ==============================================================================
+
+# Phase 1: Configuration, Environment, CLI, and Testing
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+rich==15.0.0
+pytest==9.2.0
+
+# Phase 2: Official Document Download, PDF Validation, and Table Extraction
+httpx==0.29.0
+pdfplumber==0.11.11
+pypdf==7.3.1
